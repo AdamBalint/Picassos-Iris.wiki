@@ -1,4 +1,4 @@
-Workflow
+## Workflow
 
 The workflow we have chosen for Project Iris is GitHub flow. There is nothing special pertaining to Iris and how the GitHub flow works. All the normal rules of Github flow apply including:
 
