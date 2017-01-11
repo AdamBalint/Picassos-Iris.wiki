@@ -1,4 +1,4 @@
-## Travis-CI
+## [Travis-CI](#tools-travis-ci)
 
 TravisCI is a hosted, distributed continuous integration service used to build and test projects hosted at GitHub. Team Iris will use TravisCI’s capabilities to automatically build and run tests (which we design) on all code that our programmers commit and attempt to push to a branch. 
 
