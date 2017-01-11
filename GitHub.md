@@ -27,7 +27,7 @@ You can read more about GitHub flow at [https://guides.github.com/introduction/f
 
 Here are some simple guidelines team members are expected to follow throughout the development of Iris on Git.
 
-### [Extend your Commit Messages](#commit-messages)
+### [Extend Your Commit Messages](#commit-messages)
 
 If you wrote a lot of code or implemented/changed a lot of functionality, chances are that the 50-character commit message limit simply isn’t enough to fully describe what you did.
 
