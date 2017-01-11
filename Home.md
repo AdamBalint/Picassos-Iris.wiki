@@ -1,6 +1,8 @@
 Welcome to the Picassos-Iris wiki!
 
-This wiki is used to re-create out Programmer's handbook and our Acceptance Test Handbook.
+This wiki is used to re-create out [Programmer's handbook](#programmer) and our [Acceptance Test Handbook](#acceptance).
+
+# [Programmer's Handbook](#programmer)
 
 Tools
 * [Github](https://github.com/AdamBalint/Picassos-Iris/wiki/GitHub#tools-github)
@@ -27,3 +29,6 @@ Rules
     * [Merge Conflict Management](https://github.com/AdamBalint/Picassos-Iris/wiki/Issues#merge-conflict)
 
 Plugins
+
+
+# [Acceptance Test Handbook](#acceptance)
