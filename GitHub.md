@@ -15,7 +15,7 @@ The workflow we have chosen for Project Iris is GitHub flow. There is nothing sp
     * If you are making a pull request from the ‘name_feature’ branch
         * Your pull request will try to merge with ‘development’ branch
 
-![Example workflow](https://lh3.googleusercontent.com/fCH08uY4bNwd-jyCufcc6Ld5oDeASEjuYPFKh_PjGzps7UzLUh2-mFSVpGDxULkpHrw1Bk_RzGpohcE=w1139-h947-rw)
+![Example workflow](http://i.imgur.com/pT4PThw.png)
 
 **Fig. 1** - Example of Simple Workflow Diagram
 
@@ -35,7 +35,7 @@ In short, we ask you write the title of the commit to what you did (e.g ‘imple
 
 So we ask that you extend your commit messages. You can find out how to do that at the website linked in **Fig. 4**.
 
-<img src="https://lh5.googleusercontent.com/gJ4QC9C7ms2ru3c3-_2ITBzcBxepTulRREqI5s5otgE-JjhfTvyDpYBTDoMP2skqbxtLcp-Z14ZyeXk=w1440-h826" alt="example extended commit example" />
+![Extended Commit messages](http://i.imgur.com/Wca0YE9.png)
 
 **Fig. 4** - example extended commit retrieved from 
              https://git-scm.com/book/ch5-2.html.
