@@ -15,7 +15,7 @@ The workflow we have chosen for Project Iris is GitHub flow. There is nothing sp
     * If you are making a pull request from the ‘name_feature’ branch
         * Your pull request will try to merge with ‘development’ branch
 
-<img src="https://lh3.googleusercontent.com/fCH08uY4bNwd-jyCufcc6Ld5oDeASEjuYPFKh_PjGzps7UzLUh2-mFSVpGDxULkpHrw1Bk_RzGpohcE=w1139-h947-rw" alt="Example of Simple Workflow Diagram" width="500" height="150" />
+![Example workflow](https://lh3.googleusercontent.com/fCH08uY4bNwd-jyCufcc6Ld5oDeASEjuYPFKh_PjGzps7UzLUh2-mFSVpGDxULkpHrw1Bk_RzGpohcE=w1139-h947-rw)
 
 **Fig. 1** - Example of Simple Workflow Diagram
 
