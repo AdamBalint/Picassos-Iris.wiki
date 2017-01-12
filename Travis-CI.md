@@ -6,7 +6,7 @@ We will use a Webhook to integrate TravisCI with Github that will automatically 
 
 Here is what it looks like on an example pull request in practice:
 
-<img src="https://lh6.googleusercontent.com/Hmj2uVnR5D86RFxSTycFGNFN2rXsEatti31CcfMDcgJf1phFwwxIdt7dzovpZzO4NJJ5xUuqVJHX0yA=w1139-h947" alt="Example pull request using Travis CI">
+![Example pull request](http://i.imgur.com/srOL5TB.png)
 
 **Fig. 2** - Example pull request using Travis CI retrieved from https://code.tutsplus.com/articles/team-collaboration-with-github--net-29876.
 
