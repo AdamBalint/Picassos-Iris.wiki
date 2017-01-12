@@ -1,8 +1,8 @@
 Welcome to the Picassos-Iris wiki!
 
-This wiki is used to re-create out [Programmer's handbook](#programmer) and our [Acceptance Test Handbook](#acceptance).
+This wiki is used to re-create out [Programmer's handbook](#programmer) and our [Acceptance Test Handbook](#https://github.com/AdamBalint/Picassos-Iris/wiki#acceptance).
 
-# [Programmer's Handbook](#programmer)
+# [Programmer's Handbook](#https://github.com/AdamBalint/Picassos-Iris/wiki#acceptance-test-handbook)
 
 Tools
 * [Github](https://github.com/AdamBalint/Picassos-Iris/wiki/GitHub#tools-github)
@@ -26,9 +26,9 @@ Rules
         * [Branch Management](https://github.com/AdamBalint/Picassos-Iris/wiki/GitHub#branch-management)
 * [Issues](https://github.com/AdamBalint/Picassos-Iris/wiki/Issues)
     * [Issue Tracking](https://github.com/AdamBalint/Picassos-Iris/wiki/Issues#issue-tracking)
-    * [Merge Conflict Management](https://github.com/AdamBalint/Picassos-Iris/wiki/GitHub#committing-to-iris-repository)
+    * [Merge Conflict Management](https://github.com/AdamBalint/Picassos-Iris/wiki/Issues#merge-conflict-management)
 
 Plugins
 
 
-# [Acceptance Test Handbook](#acceptance)
+# [Acceptance Test Handbook](#https://github.com/AdamBalint/Picassos-Iris/wiki#acceptance-test-handbook)
