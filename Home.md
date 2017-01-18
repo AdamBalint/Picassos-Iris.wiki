@@ -1,6 +1,6 @@
 Welcome to the Picassos-Iris wiki!
 
-This wiki is used to re-create out [Programmer's handbook](#programmer) and our [Acceptance Test Handbook](#https://github.com/AdamBalint/Picassos-Iris/wiki#acceptance).
+This wiki is used to re-create our [Programmer's handbook](#programmer) and our [Acceptance Test Handbook](#https://github.com/AdamBalint/Picassos-Iris/wiki#acceptance).
 
 # [Programmer's Handbook](#https://github.com/AdamBalint/Picassos-Iris/wiki#acceptance-test-handbook)
 
