@@ -1,4 +1,4 @@
-# [Issue Tracking](#tracking)
+## [Issue Tracking](#tracking)
 
 Project Iris will be using issues to keep track of bugs/feature requests. This will help us log our discussions on issues and features as we push commits.
 
@@ -8,7 +8,7 @@ We will be assigning issues to the relevant team members using the assign tool (
 
 **Fig. 5** - Example of Github’s issue management options
 
-# [Merge Conflict Management](#merge-conflict)
+## [Merge Conflict Management](#merge-conflict)
 
 Oh no! Merge conflicts! What do I do?
 
