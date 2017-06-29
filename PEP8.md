@@ -1,4 +1,4 @@
-#[PEP8 General Coding Guidelines](#pep8-general)
+[PEP8 General Coding Guidelines](#pep8-general)
 PEP8 is a pre-defined set of style guidelines for coding in Python. This section is going to introduce you to some of the most fundamental PEP8 coding conventions that we’ll be requiring you to use as a member of Team Iris.
 
 [Naming Conventions](#naming): All method, class, function, and variable names should be descriptive and written in all lowercase with different words separated by underscores. Some additional naming conventions that Team Iris will be using include:
